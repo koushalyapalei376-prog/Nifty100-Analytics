@@ -1,0 +1,110 @@
+company_id,company_name,latest_ratio_year,has_latest_kpi_record
+ABB,Abbott India Ltd,2024.0,True
+ADANIENSOL,Adani Energy Solutions Ltd,2024.0,True
+ADANIENT,Adani Enterprises Ltd,2024.0,True
+ADANIGREEN,Adani Green Energy Ltd,2024.0,True
+ADANIPORTS,"Adani Ports & Special Economic Zone Ltd
+",2024.0,True
+ADANIPOWER,Adani Power Ltd,2024.0,True
+AMBUJACEM,Ambuja Cements Ltd,2024.0,True
+APOLLOHOSP,"Apollo Hospitals
+Chain of Indian private hospitals",2024.0,True
+ASIANPAINT,"Asian Paints
+Indian Multi-National Paint and Coating Manufacturing Company",2024.0,True
+ATGL,Adani Total Gas Ltd,,False
+AXISBANK,Axis Bank Ltd,2024.0,True
+BAJAJ-AUTO,Bajaj Auto Ltd,2024.0,True
+BAJAJFINSV,Bajaj Finserv Ltd,2024.0,True
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd,2024.0,True
+BAJFINANCE,Bajaj Finance Ltd,2024.0,True
+BANKBARODA,Bank of Baroda,2024.0,True
+BEL,Bharat Electronics Ltd,2024.0,True
+BHARTIARTL,Bharti Airtel Ltd,2024.0,True
+BHEL,"Bharat Heavy Electricals Limited
+",2024.0,True
+BOSCHLTD,Bosch Ltd,2024.0,True
+BPCL,Bharat Petroleum Corporation Ltd,2024.0,True
+BRITANNIA,Britannia Industries Ltd,2024.0,True
+CANBK,Canara Bank,2024.0,True
+CHOLAFIN,Cholamandalam Investment & Finance Company Ltd,2024.0,True
+CIPLA,"Cipla Ltd
+",2024.0,True
+COALINDIA,Coal India Ltd,2024.0,True
+DABUR,Dabur India Ltd,2024.0,True
+DIVISLAB,Divis Laboratories Ltd,2024.0,True
+DLF,DLF Ltd,2024.0,True
+DMART,Avenue Supermarts Ltd,2024.0,True
+DRREDDY,Dr Reddys Laboratories Ltd,2024.0,True
+EICHERMOT,Eicher Motors Ltd,2024.0,True
+GAIL,GAIL (India) Ltd,2024.0,True
+GODREJCP,Godrej Consumer Products Ltd,2024.0,True
+GRASIM,Grasim Industries Ltd,2024.0,True
+HAL,Hindustan Aeronautics Ltd,2024.0,True
+HAVELLS,Havells India Ltd,2024.0,True
+HCLTECH,HCL Technologies Ltd,2024.0,True
+HDFCBANK,HDFC Bank Ltd,2024.0,True
+HDFCLIFE,HDFC Life Insurance Company Ltd,2024.0,True
+HEROMOTOCO,"Hero MotoCorp Ltd
+",2024.0,True
+HINDALCO,Hindalco Industries Ltd,2024.0,True
+HINDUNILVR,"Hindustan Unilever Ltd
+",2024.0,True
+ICICIBANK,ICICI Bank Ltd,2024.0,True
+ICICIGI,ICICI Lombard General Insurance Company Ltd,2024.0,True
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd,2024.0,True
+INDIGO,Interglobe Aviation Ltd,2024.0,True
+INDUSINDBK,IndusInd Bank Ltd,2024.0,True
+INFY,Infosys Ltd,2024.0,True
+IOC,"Indian Oil Corporation
+",2024.0,True
+IRCTC,Indian Railway Catering & Tourism Corporation Ltd,2024.0,True
+IRFC,Indian Railway Finance Corporation Ltd,2024.0,True
+ITC,"ITC Ltd
+",2024.0,True
+JINDALSTEL,Jindal Steel & Power Ltd,2024.0,True
+JIOFIN,Jio Financial Services Ltd,2024.0,True
+JSWENERGY,JSW Energy Ltd,2024.0,True
+JSWSTEEL,JSW Steel Ltd,2024.0,True
+KOTAKBANK,"Kotak Mahindra Bank Ltd
+",2024.0,True
+LICI,Life Insurance Corporation of India,2024.0,True
+LODHA,Macrotech Developers Ltd,2024.0,True
+LT,Larsen & Toubro Ltd,2024.0,True
+LTIM,LTIMindtree Ltd,2024.0,True
+M&M,"Mahindra & Mahindra Ltd
+",2024.0,True
+MARUTI,Maruti Suzuki India Ltd,2024.0,True
+MOTHERSON,Samvardhana Motherson International Ltd,2024.0,True
+NAUKRI,Info Edge (India) Ltd,2024.0,True
+NESTLEIND,Nestle India Ltd,2024.0,True
+NHPC,"NHPC Ltd
+",2024.0,True
+NTPC,NTPC Ltd,2024.0,True
+ONGC,Oil & Natural Gas Corpn Ltd,2024.0,True
+PFC,Power Finance Corporation Ltd,2024.0,True
+PIDILITIND,Pidilite Industries Ltd,2024.0,True
+PNB,Punjab National Bank,2024.0,True
+POWERGRID,Power Grid Corporation of India Ltd,2024.0,True
+RECLTD,REC Ltd,2024.0,True
+RELIANCE,"Reliance Industries Ltd
+",2024.0,True
+SBILIFE,SBI Life Insurance Company Ltd,2024.0,True
+SBIN,State Bank of India,,False
+SHREECEM,Shree Cement Ltd,2024.0,True
+SHRIRAMFIN,"Shriram Finance Ltd
+",2024.0,True
+SIEMENS,Siemens Ltd,2024.0,True
+SUNPHARMA,Sun Pharmaceuticals Industries Ltd,2024.0,True
+TATACONSUM,Tata Consumer Products Ltd,2024.0,True
+TATAMOTORS,Tata Motors Ltd,2024.0,True
+TATAPOWER,"Tata Power Company Ltd
+",2024.0,True
+TATASTEEL,"Tata Steel Ltd
+",2024.0,True
+TCS,Tata Consultancy Services Ltd,2024.0,True
+TECHM,Tech Mahindra Ltd,2024.0,True
+TITAN,"Titan Company Ltd
+",2024.0,True
+TORNTPHARM,Torrent Pharmaceuticals Ltd,2024.0,True
+TRENT,Trent Ltd,2024.0,True
+TVSMOTOR,TVS Motor Company Ltd,2024.0,True

@@ -1,0 +1,16 @@
+company_id,company_name,broad_sector,metric,metric_value,z_score
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,operating_profit_margin_pct,16331.0,3.427000889067985
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,return_on_equity_pct,892.57,3.6029633004686246
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,asset_turnover,56.3863,3.603681080554082
+TATAMOTORS,Tata Motors Ltd,Consumer Discretionary,free_cash_flow_cr,45133.0,3.3508028753585486
+BOSCHLTD,Bosch Ltd,Consumer Discretionary,earnings_per_share,844.0,3.063048573570598
+ADANIGREEN,Adani Green Energy Ltd,Energy,debt_to_equity,6.5953,3.146319115853084
+RELIANCE,"Reliance Industries Ltd
+",Energy,capex_cr,113581.0,3.008869600919237
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd,Financials,net_profit_margin_pct,432.73,4.493179235302924
+HDFCBANK,HDFC Bank Ltd,Financials,operating_profit_margin_pct,-44685.0,-3.6139124096101316
+PNB,Punjab National Bank,Financials,return_on_equity_pct,61.31999999999999,3.325790204076897
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd,Financials,interest_coverage,3764.5,3.5833283571557657
+PNB,Punjab National Bank,Financials,asset_turnover,1.507,4.333179300381165
+ICICIBANK,ICICI Bank Ltd,Financials,capex_cr,144737.0,4.408099543653695
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd,Financials,earnings_per_share,653.0,4.258383311792783
