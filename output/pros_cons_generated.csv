@@ -1,0 +1,802 @@
+company_id,insight_type,insight,confidence_score,rule_id,source_metrics
+ABB,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+ABB,pro,Strong return on equity of 32.47%.,90,PRO01,ROE
+ABB,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+ABB,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+ABB,pro,Strong interest coverage of 141.75 times.,88,PRO04,Interest coverage
+ABB,pro,Sales CAGR of 11.11% indicates growth.,88,PRO09,Historical sales CAGR
+ABB,pro,Net profit CAGR of 19.27% indicates growth.,88,PRO10,Historical profit CAGR
+ABB,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+ABB,pro,Strong net profit margin of 20.53%.,85,PRO07,Net profit margin
+ABB,pro,Strong operating profit margin of 25.00%.,85,PRO08,Operating profit margin
+ADANIENSOL,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+ADANIENSOL,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+ADANIENSOL,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+ADANIENSOL,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+ADANIENSOL,pro,Sales CAGR of 71.27% indicates growth.,88,PRO09,Historical sales CAGR
+ADANIENSOL,pro,Net profit CAGR of 15.87% indicates growth.,88,PRO10,Historical profit CAGR
+ADANIENSOL,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+ADANIENSOL,pro,Strong operating profit margin of 30.00%.,85,PRO08,Operating profit margin
+ADANIENT,con,Negative free cash flow reported.,88,CON04,Free cash flow
+ADANIENT,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+ADANIENT,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+ADANIENT,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+ADANIGREEN,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+ADANIGREEN,con,Negative free cash flow reported.,88,CON04,Free cash flow
+ADANIGREEN,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+ADANIGREEN,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+ADANIGREEN,pro,Sales CAGR of 51.56% indicates growth.,88,PRO09,Historical sales CAGR
+ADANIGREEN,pro,Net profit CAGR of 90.59% indicates growth.,88,PRO10,Historical profit CAGR
+ADANIGREEN,pro,Strong operating profit margin of 79.00%.,85,PRO08,Operating profit margin
+ADANIPORTS,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+ADANIPORTS,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+ADANIPORTS,pro,Strong interest coverage of 5.95 times.,88,PRO04,Interest coverage
+ADANIPORTS,pro,Sales CAGR of 20.05% indicates growth.,88,PRO09,Historical sales CAGR
+ADANIPORTS,pro,Net profit CAGR of 15.64% indicates growth.,88,PRO10,Historical profit CAGR
+ADANIPORTS,pro,Healthy return on equity of 15.35%.,85,PRO02,ROE
+ADANIPORTS,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+ADANIPORTS,pro,Strong net profit margin of 30.34%.,85,PRO07,Net profit margin
+ADANIPORTS,pro,Strong operating profit margin of 58.00%.,85,PRO08,Operating profit margin
+ADANIPOWER,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+ADANIPOWER,pro,Strong return on equity of 48.28%.,90,PRO01,ROE
+ADANIPOWER,pro,Strong interest coverage of 8.30 times.,88,PRO04,Interest coverage
+ADANIPOWER,pro,Sales CAGR of 20.14% indicates growth.,88,PRO09,Historical sales CAGR
+ADANIPOWER,pro,Net profit CAGR of 57.47% indicates growth.,88,PRO10,Historical profit CAGR
+ADANIPOWER,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+ADANIPOWER,pro,Strong net profit margin of 41.37%.,85,PRO07,Net profit margin
+ADANIPOWER,pro,Strong operating profit margin of 36.00%.,85,PRO08,Operating profit margin
+AMBUJACEM,con,Negative free cash flow reported.,88,CON04,Free cash flow
+AMBUJACEM,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+AMBUJACEM,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+AMBUJACEM,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+AMBUJACEM,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+AMBUJACEM,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+AMBUJACEM,pro,Strong interest coverage of 28.26 times.,88,PRO04,Interest coverage
+AMBUJACEM,pro,Sales CAGR of 10.74% indicates growth.,88,PRO09,Historical sales CAGR
+AMBUJACEM,pro,Net profit CAGR of 11.44% indicates growth.,88,PRO10,Historical profit CAGR
+AMBUJACEM,pro,Strong operating profit margin of 19.00%.,85,PRO08,Operating profit margin
+AMBUJACEM,pro,Dividend yield of 3.10% indicates dividend income.,80,PRO12,Dividend yield
+APOLLOHOSP,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+APOLLOHOSP,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+APOLLOHOSP,pro,Strong interest coverage of 5.57 times.,88,PRO04,Interest coverage
+APOLLOHOSP,pro,Sales CAGR of 15.87% indicates growth.,88,PRO09,Historical sales CAGR
+APOLLOHOSP,pro,Net profit CAGR of 10.79% indicates growth.,88,PRO10,Historical profit CAGR
+APOLLOHOSP,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+APOLLOHOSP,pro,Dividend yield of 3.22% indicates dividend income.,80,PRO12,Dividend yield
+ASIANPAINT,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+ASIANPAINT,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+ASIANPAINT,pro,Strong return on equity of 29.68%.,90,PRO01,ROE
+ASIANPAINT,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+ASIANPAINT,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+ASIANPAINT,pro,Strong interest coverage of 41.00 times.,88,PRO04,Interest coverage
+ASIANPAINT,pro,Sales CAGR of 11.71% indicates growth.,88,PRO09,Historical sales CAGR
+ASIANPAINT,pro,Net profit CAGR of 15.31% indicates growth.,88,PRO10,Historical profit CAGR
+ASIANPAINT,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+ASIANPAINT,pro,Strong net profit margin of 15.66%.,85,PRO07,Net profit margin
+ASIANPAINT,pro,Strong operating profit margin of 21.00%.,85,PRO08,Operating profit margin
+ATGL,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+ATGL,pro,Sales CAGR of 21.75% indicates growth.,88,PRO09,Historical sales CAGR
+ATGL,pro,Net profit CAGR of 26.63% indicates growth.,88,PRO10,Historical profit CAGR
+AXISBANK,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+AXISBANK,con,Negative free cash flow reported.,88,CON04,Free cash flow
+AXISBANK,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+AXISBANK,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+AXISBANK,pro,Sales CAGR of 13.49% indicates growth.,88,PRO09,Historical sales CAGR
+AXISBANK,pro,Net profit CAGR of 15.33% indicates growth.,88,PRO10,Historical profit CAGR
+AXISBANK,pro,Healthy return on equity of 15.83%.,85,PRO02,ROE
+AXISBANK,pro,Strong net profit margin of 22.73%.,85,PRO07,Net profit margin
+AXISBANK,pro,Strong operating profit margin of 11952.00%.,85,PRO08,Operating profit margin
+BAJAJ-AUTO,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+BAJAJ-AUTO,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+BAJAJ-AUTO,pro,Strong return on equity of 26.61%.,90,PRO01,ROE
+BAJAJ-AUTO,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+BAJAJ-AUTO,pro,Strong interest coverage of 174.42 times.,88,PRO04,Interest coverage
+BAJAJ-AUTO,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+BAJAJ-AUTO,pro,Strong net profit margin of 17.18%.,85,PRO07,Net profit margin
+BAJAJ-AUTO,pro,Strong operating profit margin of 20.00%.,85,PRO08,Operating profit margin
+BAJAJ-AUTO,pro,Dividend yield of 3.59% indicates dividend income.,80,PRO12,Dividend yield
+BAJAJFINSV,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+BAJAJFINSV,con,Negative free cash flow reported.,88,CON04,Free cash flow
+BAJAJFINSV,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+BAJAJFINSV,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+BAJAJFINSV,pro,Strong return on equity of 25.85%.,90,PRO01,ROE
+BAJAJFINSV,pro,Sales CAGR of 26.87% indicates growth.,88,PRO09,Historical sales CAGR
+BAJAJFINSV,pro,Net profit CAGR of 19.42% indicates growth.,88,PRO10,Historical profit CAGR
+BAJAJFINSV,pro,Strong operating profit margin of 37.00%.,85,PRO08,Operating profit margin
+BAJAJFINSV,pro,Dividend yield of 2.56% indicates dividend income.,80,PRO12,Dividend yield
+BAJAJFINSV,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+BAJAJHLDNG,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+BAJAJHLDNG,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+BAJAJHLDNG,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+BAJAJHLDNG,pro,Strong interest coverage of 3764.50 times.,88,PRO04,Interest coverage
+BAJAJHLDNG,pro,Sales CAGR of 15.86% indicates growth.,88,PRO09,Historical sales CAGR
+BAJAJHLDNG,pro,Net profit CAGR of 13.35% indicates growth.,88,PRO10,Historical profit CAGR
+BAJAJHLDNG,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+BAJAJHLDNG,pro,Strong net profit margin of 432.73%.,85,PRO07,Net profit margin
+BAJAJHLDNG,pro,Strong operating profit margin of 92.00%.,85,PRO08,Operating profit margin
+BAJAJHLDNG,pro,Dividend yield of 3.37% indicates dividend income.,80,PRO12,Dividend yield
+BAJFINANCE,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+BAJFINANCE,con,Negative free cash flow reported.,88,CON04,Free cash flow
+BAJFINANCE,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+BAJFINANCE,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+BAJFINANCE,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+BAJFINANCE,pro,Strong interest coverage of 2689.17 times.,88,PRO04,Interest coverage
+BAJFINANCE,pro,Sales CAGR of 29.43% indicates growth.,88,PRO09,Historical sales CAGR
+BAJFINANCE,pro,Net profit CAGR of 36.17% indicates growth.,88,PRO10,Historical profit CAGR
+BAJFINANCE,pro,Healthy return on equity of 18.84%.,85,PRO02,ROE
+BAJFINANCE,pro,Strong net profit margin of 26.29%.,85,PRO07,Net profit margin
+BAJFINANCE,pro,Strong operating profit margin of 19987.00%.,85,PRO08,Operating profit margin
+BANKBARODA,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+BANKBARODA,con,Negative free cash flow reported.,88,CON04,Free cash flow
+BANKBARODA,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+BANKBARODA,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+BANKBARODA,pro,Sales CAGR of 11.31% indicates growth.,88,PRO09,Historical sales CAGR
+BANKBARODA,pro,Net profit CAGR of 13.19% indicates growth.,88,PRO10,Historical profit CAGR
+BANKBARODA,pro,Healthy return on equity of 15.76%.,85,PRO02,ROE
+BANKBARODA,pro,Strong net profit margin of 15.94%.,85,PRO07,Net profit margin
+BANKBARODA,pro,Strong operating profit margin of 4102.00%.,85,PRO08,Operating profit margin
+BANKBARODA,pro,Dividend yield of 2.62% indicates dividend income.,80,PRO12,Dividend yield
+BANKBARODA,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+BEL,con,Negative free cash flow reported.,88,CON04,Free cash flow
+BEL,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+BEL,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+BEL,pro,Strong return on equity of 4744.05%.,90,PRO01,ROE
+BEL,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+BEL,pro,Strong interest coverage of 476.75 times.,88,PRO04,Interest coverage
+BEL,pro,Sales CAGR of 11.25% indicates growth.,88,PRO09,Historical sales CAGR
+BEL,pro,Net profit CAGR of 14.36% indicates growth.,88,PRO10,Historical profit CAGR
+BEL,pro,Strong net profit margin of 19.66%.,85,PRO07,Net profit margin
+BEL,pro,Strong operating profit margin of 25.00%.,85,PRO08,Operating profit margin
+BEL,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+BHARTIARTL,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+BHARTIARTL,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+BHARTIARTL,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+BHARTIARTL,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+BHARTIARTL,pro,Strong interest coverage of 3.31 times.,88,PRO04,Interest coverage
+BHARTIARTL,pro,Net profit CAGR of 12.84% indicates growth.,88,PRO10,Historical profit CAGR
+BHARTIARTL,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+BHARTIARTL,pro,Strong operating profit margin of 52.00%.,85,PRO08,Operating profit margin
+BHEL,con,Negative free cash flow reported.,88,CON04,Free cash flow
+BHEL,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+BHEL,con,Low return on equity of 1.15%.,85,CON01,ROE
+BHEL,con,Historical sales CAGR is negative.,85,CON08,Historical sales CAGR
+BHEL,con,Historical net profit CAGR is negative.,85,CON09,Historical profit CAGR
+BHEL,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+BHEL,con,Low operating profit margin of 3.00%.,82,CON07,Operating profit margin
+BHEL,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+BHEL,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+BHEL,pro,Dividend yield of 4.04% indicates dividend income.,80,PRO12,Dividend yield
+BOSCHLTD,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+BOSCHLTD,pro,Strong return on equity of 20.64%.,90,PRO01,ROE
+BOSCHLTD,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+BOSCHLTD,pro,Strong interest coverage of 71.78 times.,88,PRO04,Interest coverage
+BOSCHLTD,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+BOSCHLTD,pro,Dividend yield of 4.23% indicates dividend income.,80,PRO12,Dividend yield
+BPCL,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+BPCL,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+BPCL,pro,Strong return on equity of 35.51%.,90,PRO01,ROE
+BPCL,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+BPCL,pro,Strong interest coverage of 11.36 times.,88,PRO04,Interest coverage
+BPCL,pro,Net profit CAGR of 27.01% indicates growth.,88,PRO10,Historical profit CAGR
+BPCL,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+BRITANNIA,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+BRITANNIA,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+BRITANNIA,pro,Strong return on equity of 54.15%.,90,PRO01,ROE
+BRITANNIA,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+BRITANNIA,pro,Strong interest coverage of 20.60 times.,88,PRO04,Interest coverage
+BRITANNIA,pro,Net profit CAGR of 21.09% indicates growth.,88,PRO10,Historical profit CAGR
+BRITANNIA,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+BRITANNIA,pro,Strong operating profit margin of 19.00%.,85,PRO08,Operating profit margin
+CANBK,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+CANBK,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+CANBK,con,Low operating profit margin of -7745.00%.,82,CON07,Operating profit margin
+CANBK,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+CANBK,pro,Sales CAGR of 11.29% indicates growth.,88,PRO09,Historical sales CAGR
+CANBK,pro,Net profit CAGR of 16.05% indicates growth.,88,PRO10,Historical profit CAGR
+CANBK,pro,Healthy return on equity of 16.72%.,85,PRO02,ROE
+CANBK,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+CANBK,pro,Dividend yield of 3.81% indicates dividend income.,80,PRO12,Dividend yield
+CHOLAFIN,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+CHOLAFIN,con,Negative free cash flow reported.,88,CON04,Free cash flow
+CHOLAFIN,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+CHOLAFIN,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+CHOLAFIN,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+CHOLAFIN,pro,Strong interest coverage of 21.21 times.,88,PRO04,Interest coverage
+CHOLAFIN,pro,Sales CAGR of 20.04% indicates growth.,88,PRO09,Historical sales CAGR
+CHOLAFIN,pro,Net profit CAGR of 24.46% indicates growth.,88,PRO10,Historical profit CAGR
+CHOLAFIN,pro,Healthy return on equity of 17.46%.,85,PRO02,ROE
+CHOLAFIN,pro,Strong net profit margin of 17.85%.,85,PRO07,Net profit margin
+CHOLAFIN,pro,Strong operating profit margin of 4548.00%.,85,PRO08,Operating profit margin
+CHOLAFIN,pro,Dividend yield of 2.83% indicates dividend income.,80,PRO12,Dividend yield
+CHOLAFIN,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+CIPLA,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+CIPLA,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+CIPLA,pro,Strong interest coverage of 35.34 times.,88,PRO04,Interest coverage
+CIPLA,pro,Sales CAGR of 10.88% indicates growth.,88,PRO09,Historical sales CAGR
+CIPLA,pro,Healthy return on equity of 15.55%.,85,PRO02,ROE
+CIPLA,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+CIPLA,pro,Strong net profit margin of 16.12%.,85,PRO07,Net profit margin
+CIPLA,pro,Strong operating profit margin of 6291.00%.,85,PRO08,Operating profit margin
+COALINDIA,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+COALINDIA,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+COALINDIA,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+COALINDIA,pro,Strong return on equity of 45.17%.,90,PRO01,ROE
+COALINDIA,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+COALINDIA,pro,Strong interest coverage of 11.24 times.,88,PRO04,Interest coverage
+COALINDIA,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+COALINDIA,pro,Strong net profit margin of 26.26%.,85,PRO07,Net profit margin
+COALINDIA,pro,Strong operating profit margin of 47971.00%.,85,PRO08,Operating profit margin
+COALINDIA,pro,Dividend yield of 4.38% indicates dividend income.,80,PRO12,Dividend yield
+DABUR,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+DABUR,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+DABUR,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+DABUR,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+DABUR,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+DABUR,pro,Strong interest coverage of 23.24 times.,88,PRO04,Interest coverage
+DABUR,pro,Healthy return on equity of 18.36%.,85,PRO02,ROE
+DABUR,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+DABUR,pro,Strong operating profit margin of 19.00%.,85,PRO08,Operating profit margin
+DABUR,pro,Dividend yield of 3.42% indicates dividend income.,80,PRO12,Dividend yield
+DIVISLAB,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+DIVISLAB,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+DIVISLAB,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+DIVISLAB,pro,Strong interest coverage of 636.25 times.,88,PRO04,Interest coverage
+DIVISLAB,pro,Sales CAGR of 12.51% indicates growth.,88,PRO09,Historical sales CAGR
+DIVISLAB,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+DIVISLAB,pro,Strong net profit margin of 20.40%.,85,PRO07,Net profit margin
+DIVISLAB,pro,Strong operating profit margin of 28.00%.,85,PRO08,Operating profit margin
+DLF,con,Low return on equity of 6.91%.,85,CON01,ROE
+DLF,con,Historical sales CAGR is negative.,85,CON08,Historical sales CAGR
+DLF,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+DLF,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+DLF,pro,Strong interest coverage of 7.46 times.,88,PRO04,Interest coverage
+DLF,pro,Net profit CAGR of 13.65% indicates growth.,88,PRO10,Historical profit CAGR
+DLF,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+DLF,pro,Strong net profit margin of 42.38%.,85,PRO07,Net profit margin
+DLF,pro,Strong operating profit margin of 33.00%.,85,PRO08,Operating profit margin
+DLF,pro,Dividend yield of 2.58% indicates dividend income.,80,PRO12,Dividend yield
+DMART,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+DMART,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+DMART,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+DMART,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+DMART,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+DMART,pro,Strong interest coverage of 73.29 times.,88,PRO04,Interest coverage
+DMART,pro,Sales CAGR of 28.07% indicates growth.,88,PRO09,Historical sales CAGR
+DMART,pro,Net profit CAGR of 34.93% indicates growth.,88,PRO10,Historical profit CAGR
+DMART,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+DRREDDY,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+DRREDDY,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+DRREDDY,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+DRREDDY,pro,Strong interest coverage of 51.71 times.,88,PRO04,Interest coverage
+DRREDDY,pro,Net profit CAGR of 12.50% indicates growth.,88,PRO10,Historical profit CAGR
+DRREDDY,pro,Healthy return on equity of 19.74%.,85,PRO02,ROE
+DRREDDY,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+DRREDDY,pro,Strong net profit margin of 19.91%.,85,PRO07,Net profit margin
+DRREDDY,pro,Strong operating profit margin of 28.00%.,85,PRO08,Operating profit margin
+DRREDDY,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+EICHERMOT,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+EICHERMOT,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+EICHERMOT,pro,Strong return on equity of 22.17%.,90,PRO01,ROE
+EICHERMOT,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+EICHERMOT,pro,Strong interest coverage of 114.71 times.,88,PRO04,Interest coverage
+EICHERMOT,pro,Net profit CAGR of 19.43% indicates growth.,88,PRO10,Historical profit CAGR
+EICHERMOT,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+EICHERMOT,pro,Strong net profit margin of 24.20%.,85,PRO07,Net profit margin
+EICHERMOT,pro,Strong operating profit margin of 26.00%.,85,PRO08,Operating profit margin
+EICHERMOT,pro,Dividend yield of 4.41% indicates dividend income.,80,PRO12,Dividend yield
+EICHERMOT,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+GAIL,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+GAIL,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+GAIL,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+GAIL,pro,Strong interest coverage of 23.62 times.,88,PRO04,Interest coverage
+GAIL,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+GODREJCP,con,Negative net profit margin reported.,95,CON06,Net profit margin
+GODREJCP,con,Negative free cash flow reported.,88,CON04,Free cash flow
+GODREJCP,con,Low return on equity of -4.45%.,85,CON01,ROE
+GODREJCP,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+GODREJCP,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+GODREJCP,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+GODREJCP,pro,Strong operating profit margin of 21.00%.,85,PRO08,Operating profit margin
+GODREJCP,pro,Dividend yield of 3.09% indicates dividend income.,80,PRO12,Dividend yield
+GRASIM,con,Negative free cash flow reported.,88,CON04,Free cash flow
+GRASIM,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+GRASIM,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+GRASIM,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+GRASIM,pro,Strong interest coverage of 3.02 times.,88,PRO04,Interest coverage
+GRASIM,pro,Sales CAGR of 15.09% indicates growth.,88,PRO09,Historical sales CAGR
+GRASIM,pro,Strong operating profit margin of 21.00%.,85,PRO08,Operating profit margin
+HAL,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+HAL,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+HAL,pro,Strong return on equity of 3816.58%.,90,PRO01,ROE
+HAL,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+HAL,pro,Strong interest coverage of 270.88 times.,88,PRO04,Interest coverage
+HAL,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+HAL,pro,Strong net profit margin of 25.00%.,85,PRO07,Net profit margin
+HAL,pro,Strong operating profit margin of 32.00%.,85,PRO08,Operating profit margin
+HAL,pro,Dividend yield of 2.77% indicates dividend income.,80,PRO12,Dividend yield
+HAVELLS,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+HAVELLS,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+HAVELLS,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+HAVELLS,pro,Strong interest coverage of 25.36 times.,88,PRO04,Interest coverage
+HAVELLS,pro,Healthy return on equity of 17.07%.,85,PRO02,ROE
+HAVELLS,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+HAVELLS,pro,Dividend yield of 2.60% indicates dividend income.,80,PRO12,Dividend yield
+HCLTECH,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+HCLTECH,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+HCLTECH,pro,Strong return on equity of 23.01%.,90,PRO01,ROE
+HCLTECH,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+HCLTECH,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+HCLTECH,pro,Strong interest coverage of 46.46 times.,88,PRO04,Interest coverage
+HCLTECH,pro,Sales CAGR of 14.17% indicates growth.,88,PRO09,Historical sales CAGR
+HCLTECH,pro,Net profit CAGR of 13.14% indicates growth.,88,PRO10,Historical profit CAGR
+HCLTECH,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+HCLTECH,pro,Strong operating profit margin of 22.00%.,85,PRO08,Operating profit margin
+HDFCBANK,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+HDFCBANK,con,Low interest coverage may indicate difficulty servicing interest.,90,CON03,Interest coverage
+HDFCBANK,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+HDFCBANK,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+HDFCBANK,con,Low operating profit margin of -44685.00%.,82,CON07,Operating profit margin
+HDFCBANK,pro,Sales CAGR of 20.68% indicates growth.,88,PRO09,Historical sales CAGR
+HDFCBANK,pro,Net profit CAGR of 22.69% indicates growth.,88,PRO10,Historical profit CAGR
+HDFCBANK,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+HDFCBANK,pro,Strong net profit margin of 23.07%.,85,PRO07,Net profit margin
+HDFCBANK,pro,Dividend yield of 4.33% indicates dividend income.,80,PRO12,Dividend yield
+HDFCLIFE,con,Negative free cash flow reported.,88,CON04,Free cash flow
+HDFCLIFE,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+HDFCLIFE,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+HDFCLIFE,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+HDFCLIFE,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+HDFCLIFE,pro,Strong interest coverage of 192.29 times.,88,PRO04,Interest coverage
+HDFCLIFE,pro,Sales CAGR of 19.68% indicates growth.,88,PRO09,Historical sales CAGR
+HDFCLIFE,pro,Net profit CAGR of 12.12% indicates growth.,88,PRO10,Historical profit CAGR
+HDFCLIFE,pro,Strong operating profit margin of 531.00%.,85,PRO08,Operating profit margin
+HDFCLIFE,pro,Dividend yield of 3.22% indicates dividend income.,80,PRO12,Dividend yield
+HEROMOTOCO,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+HEROMOTOCO,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+HEROMOTOCO,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+HEROMOTOCO,pro,Strong return on equity of 21.14%.,90,PRO01,ROE
+HEROMOTOCO,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+HEROMOTOCO,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+HEROMOTOCO,pro,Strong interest coverage of 47.27 times.,88,PRO04,Interest coverage
+HEROMOTOCO,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+HEROMOTOCO,pro,Strong operating profit margin of 5235.00%.,85,PRO08,Operating profit margin
+HINDALCO,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+HINDALCO,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+HINDALCO,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+HINDALCO,pro,Strong interest coverage of 126.47 times.,88,PRO04,Interest coverage
+HINDALCO,pro,Net profit CAGR of 11.70% indicates growth.,88,PRO10,Historical profit CAGR
+HINDALCO,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+HINDALCO,pro,Strong operating profit margin of 23872.00%.,85,PRO08,Operating profit margin
+HINDUNILVR,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+HINDUNILVR,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+HINDUNILVR,pro,Strong return on equity of 20.07%.,90,PRO01,ROE
+HINDUNILVR,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+HINDUNILVR,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+HINDUNILVR,pro,Strong interest coverage of 57.85 times.,88,PRO04,Interest coverage
+HINDUNILVR,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+HINDUNILVR,pro,Strong net profit margin of 16.61%.,85,PRO07,Net profit margin
+HINDUNILVR,pro,Strong operating profit margin of 14659.00%.,85,PRO08,Operating profit margin
+HINDUNILVR,pro,Dividend yield of 4.32% indicates dividend income.,80,PRO12,Dividend yield
+ICICIBANK,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+ICICIBANK,con,Low interest coverage may indicate difficulty servicing interest.,90,CON03,Interest coverage
+ICICIBANK,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+ICICIBANK,con,Low operating profit margin of -14152.00%.,82,CON07,Operating profit margin
+ICICIBANK,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+ICICIBANK,pro,Sales CAGR of 12.22% indicates growth.,88,PRO09,Historical sales CAGR
+ICICIBANK,pro,Net profit CAGR of 14.77% indicates growth.,88,PRO10,Historical profit CAGR
+ICICIBANK,pro,Healthy return on equity of 17.99%.,85,PRO02,ROE
+ICICIBANK,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+ICICIBANK,pro,Strong net profit margin of 28.89%.,85,PRO07,Net profit margin
+ICICIBANK,pro,Dividend yield of 3.43% indicates dividend income.,80,PRO12,Dividend yield
+ICICIGI,con,No predefined risk threshold was triggered; risks outside this rule-based screen remain unassessed.,61,CON_FALLBACK,Rule-based screening limitation
+ICICIGI,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+ICICIGI,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+ICICIGI,pro,Strong interest coverage of 160.03 times.,88,PRO04,Interest coverage
+ICICIGI,pro,Sales CAGR of 15.98% indicates growth.,88,PRO09,Historical sales CAGR
+ICICIGI,pro,Net profit CAGR of 16.64% indicates growth.,88,PRO10,Historical profit CAGR
+ICICIGI,pro,Healthy return on equity of 15.72%.,85,PRO02,ROE
+ICICIGI,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+ICICIGI,pro,Strong operating profit margin of 2577.00%.,85,PRO08,Operating profit margin
+ICICIGI,pro,Dividend yield of 3.46% indicates dividend income.,80,PRO12,Dividend yield
+ICICIPRULI,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+ICICIPRULI,con,Low return on equity of 7.73%.,85,CON01,ROE
+ICICIPRULI,con,Historical net profit CAGR is negative.,85,CON09,Historical profit CAGR
+ICICIPRULI,con,Low operating profit margin of -1829.00%.,82,CON07,Operating profit margin
+ICICIPRULI,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+ICICIPRULI,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+ICICIPRULI,pro,Strong interest coverage of 31.02 times.,88,PRO04,Interest coverage
+ICICIPRULI,pro,Sales CAGR of 14.67% indicates growth.,88,PRO09,Historical sales CAGR
+ICICIPRULI,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+INDIGO,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+INDIGO,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+INDIGO,pro,Strong return on equity of 892.57%.,90,PRO01,ROE
+INDIGO,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+INDIGO,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+INDIGO,pro,Strong interest coverage of 22.61 times.,88,PRO04,Interest coverage
+INDIGO,pro,Sales CAGR of 20.08% indicates growth.,88,PRO09,Historical sales CAGR
+INDIGO,pro,Net profit CAGR of 23.70% indicates growth.,88,PRO10,Historical profit CAGR
+INDIGO,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+INDIGO,pro,Strong operating profit margin of 16331.00%.,85,PRO08,Operating profit margin
+INDIGO,pro,Dividend yield of 4.27% indicates dividend income.,80,PRO12,Dividend yield
+INDUSINDBK,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+INDUSINDBK,con,Negative free cash flow reported.,88,CON04,Free cash flow
+INDUSINDBK,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+INDUSINDBK,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+INDUSINDBK,pro,Sales CAGR of 18.63% indicates growth.,88,PRO09,Historical sales CAGR
+INDUSINDBK,pro,Net profit CAGR of 21.39% indicates growth.,88,PRO10,Historical profit CAGR
+INDUSINDBK,pro,Strong net profit margin of 19.56%.,85,PRO07,Net profit margin
+INDUSINDBK,pro,Strong operating profit margin of 2978.00%.,85,PRO08,Operating profit margin
+INDUSINDBK,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+INFY,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+INFY,pro,Strong return on equity of 29.79%.,90,PRO01,ROE
+INFY,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+INFY,pro,Strong interest coverage of 87.52 times.,88,PRO04,Interest coverage
+INFY,pro,Sales CAGR of 12.93% indicates growth.,88,PRO09,Historical sales CAGR
+INFY,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+INFY,pro,Strong net profit margin of 17.08%.,85,PRO07,Net profit margin
+INFY,pro,Strong operating profit margin of 24.00%.,85,PRO08,Operating profit margin
+INFY,pro,Dividend yield of 4.10% indicates dividend income.,80,PRO12,Dividend yield
+IOC,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+IOC,pro,Strong return on equity of 23.53%.,90,PRO01,ROE
+IOC,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+IOC,pro,Strong interest coverage of 10.28 times.,88,PRO04,Interest coverage
+IOC,pro,Net profit CAGR of 25.25% indicates growth.,88,PRO10,Historical profit CAGR
+IOC,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+IRCTC,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+IRCTC,pro,Strong return on equity of 34.40%.,90,PRO01,ROE
+IRCTC,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+IRCTC,pro,Strong interest coverage of 82.74 times.,88,PRO04,Interest coverage
+IRCTC,pro,Sales CAGR of 16.76% indicates growth.,88,PRO09,Historical sales CAGR
+IRCTC,pro,Net profit CAGR of 26.81% indicates growth.,88,PRO10,Historical profit CAGR
+IRCTC,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+IRCTC,pro,Strong net profit margin of 26.02%.,85,PRO07,Net profit margin
+IRCTC,pro,Strong operating profit margin of 34.00%.,85,PRO08,Operating profit margin
+IRFC,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+IRFC,con,Low interest coverage may indicate difficulty servicing interest.,90,CON03,Interest coverage
+IRFC,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+IRFC,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+IRFC,pro,Sales CAGR of 15.33% indicates growth.,88,PRO09,Historical sales CAGR
+IRFC,pro,Net profit CAGR of 25.61% indicates growth.,88,PRO10,Historical profit CAGR
+IRFC,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+IRFC,pro,Strong net profit margin of 24.06%.,85,PRO07,Net profit margin
+IRFC,pro,Strong operating profit margin of 100.00%.,85,PRO08,Operating profit margin
+IRFC,pro,Dividend yield of 2.82% indicates dividend income.,80,PRO12,Dividend yield
+IRFC,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+ITC,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+ITC,pro,Strong return on equity of 27.85%.,90,PRO01,ROE
+ITC,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+ITC,pro,Strong interest coverage of 362.96 times.,88,PRO04,Interest coverage
+ITC,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+ITC,pro,Strong net profit margin of 29.28%.,85,PRO07,Net profit margin
+ITC,pro,Strong operating profit margin of 37.00%.,85,PRO08,Operating profit margin
+ITC,pro,Dividend yield of 4.26% indicates dividend income.,80,PRO12,Dividend yield
+JINDALSTEL,con,Negative free cash flow reported.,88,CON04,Free cash flow
+JINDALSTEL,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+JINDALSTEL,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+JINDALSTEL,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+JINDALSTEL,pro,Strong interest coverage of 8.00 times.,88,PRO04,Interest coverage
+JINDALSTEL,pro,Strong operating profit margin of 20.00%.,85,PRO08,Operating profit margin
+JIOFIN,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+JIOFIN,con,Low return on equity of 1.15%.,85,CON01,ROE
+JIOFIN,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+JIOFIN,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+JIOFIN,pro,Strong interest coverage of 198.80 times.,88,PRO04,Interest coverage
+JIOFIN,pro,Sales CAGR of 4022.22% indicates growth.,88,PRO09,Historical sales CAGR
+JIOFIN,pro,Net profit CAGR of 5077.42% indicates growth.,88,PRO10,Historical profit CAGR
+JIOFIN,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+JIOFIN,pro,Strong net profit margin of 86.52%.,85,PRO07,Net profit margin
+JIOFIN,pro,Strong operating profit margin of 84.00%.,85,PRO08,Operating profit margin
+JIOFIN,pro,Dividend yield of 3.09% indicates dividend income.,80,PRO12,Dividend yield
+JSWENERGY,con,Negative free cash flow reported.,88,CON04,Free cash flow
+JSWENERGY,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+JSWENERGY,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+JSWENERGY,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+JSWENERGY,pro,Strong net profit margin of 15.02%.,85,PRO07,Net profit margin
+JSWENERGY,pro,Strong operating profit margin of 47.00%.,85,PRO08,Operating profit margin
+JSWSTEEL,con,Negative free cash flow reported.,88,CON04,Free cash flow
+JSWSTEEL,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+JSWSTEEL,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+JSWSTEEL,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+JSWSTEEL,pro,Strong interest coverage of 3.66 times.,88,PRO04,Interest coverage
+JSWSTEEL,pro,Sales CAGR of 14.84% indicates growth.,88,PRO09,Historical sales CAGR
+JSWSTEEL,pro,Net profit CAGR of 22.90% indicates growth.,88,PRO10,Historical profit CAGR
+JSWSTEEL,pro,Strong operating profit margin of 16.00%.,85,PRO08,Operating profit margin
+JSWSTEEL,pro,Dividend yield of 2.94% indicates dividend income.,80,PRO12,Dividend yield
+KOTAKBANK,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+KOTAKBANK,con,Low interest coverage may indicate difficulty servicing interest.,90,CON03,Interest coverage
+KOTAKBANK,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+KOTAKBANK,con,Low operating profit margin of -13382.00%.,82,CON07,Operating profit margin
+KOTAKBANK,pro,Sales CAGR of 16.15% indicates growth.,88,PRO09,Historical sales CAGR
+KOTAKBANK,pro,Net profit CAGR of 21.00% indicates growth.,88,PRO10,Historical profit CAGR
+KOTAKBANK,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+KOTAKBANK,pro,Strong net profit margin of 32.39%.,85,PRO07,Net profit margin
+LICI,con,Low operating profit margin of 4.00%.,82,CON07,Operating profit margin
+LICI,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+LICI,pro,Strong return on equity of 49.45%.,90,PRO01,ROE
+LICI,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+LICI,pro,Strong interest coverage of 371.94 times.,88,PRO04,Interest coverage
+LICI,pro,Net profit CAGR of 73.18% indicates growth.,88,PRO10,Historical profit CAGR
+LICI,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+LICI,pro,Dividend yield of 3.77% indicates dividend income.,80,PRO12,Dividend yield
+LODHA,con,Negative free cash flow reported.,88,CON04,Free cash flow
+LODHA,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+LODHA,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+LODHA,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+LODHA,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+LODHA,pro,Strong interest coverage of 5.63 times.,88,PRO04,Interest coverage
+LODHA,pro,Sales CAGR of 12.73% indicates growth.,88,PRO09,Historical sales CAGR
+LODHA,pro,Net profit CAGR of 14.61% indicates growth.,88,PRO10,Historical profit CAGR
+LODHA,pro,Strong net profit margin of 15.06%.,85,PRO07,Net profit margin
+LODHA,pro,Strong operating profit margin of 26.00%.,85,PRO08,Operating profit margin
+LODHA,pro,Dividend yield of 4.05% indicates dividend income.,80,PRO12,Dividend yield
+LT,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+LT,pro,Strong return on equity of 77.67%.,90,PRO01,ROE
+LT,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+LT,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+LT,pro,Strong interest coverage of 3.54 times.,88,PRO04,Interest coverage
+LT,pro,Sales CAGR of 10.41% indicates growth.,88,PRO09,Historical sales CAGR
+LT,pro,Net profit CAGR of 10.29% indicates growth.,88,PRO10,Historical profit CAGR
+LT,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+LTIM,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+LTIM,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+LTIM,pro,Strong return on equity of 22.90%.,90,PRO01,ROE
+LTIM,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+LTIM,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+LTIM,pro,Strong interest coverage of 31.93 times.,88,PRO04,Interest coverage
+LTIM,pro,Sales CAGR of 22.38% indicates growth.,88,PRO09,Historical sales CAGR
+LTIM,pro,Net profit CAGR of 21.02% indicates growth.,88,PRO10,Historical profit CAGR
+LTIM,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+LTIM,pro,Strong operating profit margin of 18.00%.,85,PRO08,Operating profit margin
+LTIM,pro,Dividend yield of 4.43% indicates dividend income.,80,PRO12,Dividend yield
+M&M,con,Negative free cash flow reported.,88,CON04,Free cash flow
+M&M,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+M&M,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+M&M,pro,Strong interest coverage of 3.76 times.,88,PRO04,Interest coverage
+M&M,pro,Net profit CAGR of 10.41% indicates growth.,88,PRO10,Historical profit CAGR
+M&M,pro,Healthy return on equity of 18.54%.,85,PRO02,ROE
+M&M,pro,Strong operating profit margin of 18.00%.,85,PRO08,Operating profit margin
+M&M,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+MARUTI,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+MARUTI,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+MARUTI,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+MARUTI,pro,Strong interest coverage of 117.91 times.,88,PRO04,Interest coverage
+MARUTI,pro,Sales CAGR of 11.16% indicates growth.,88,PRO09,Historical sales CAGR
+MARUTI,pro,Net profit CAGR of 16.69% indicates growth.,88,PRO10,Historical profit CAGR
+MARUTI,pro,Healthy return on equity of 15.75%.,85,PRO02,ROE
+MARUTI,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+MOTHERSON,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+MOTHERSON,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+MOTHERSON,pro,Strong interest coverage of 5.22 times.,88,PRO04,Interest coverage
+MOTHERSON,pro,Sales CAGR of 13.17% indicates growth.,88,PRO09,Historical sales CAGR
+MOTHERSON,pro,Net profit CAGR of 18.85% indicates growth.,88,PRO10,Historical profit CAGR
+MOTHERSON,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+MOTHERSON,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+NAUKRI,con,Negative free cash flow reported.,88,CON04,Free cash flow
+NAUKRI,con,Low return on equity of 1.97%.,85,CON01,ROE
+NAUKRI,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+NAUKRI,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+NAUKRI,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+NAUKRI,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+NAUKRI,pro,Strong interest coverage of 28.97 times.,88,PRO04,Interest coverage
+NAUKRI,pro,Sales CAGR of 16.52% indicates growth.,88,PRO09,Historical sales CAGR
+NAUKRI,pro,Net profit CAGR of 20.57% indicates growth.,88,PRO10,Historical profit CAGR
+NAUKRI,pro,Strong net profit margin of 23.46%.,85,PRO07,Net profit margin
+NAUKRI,pro,Strong operating profit margin of 28.00%.,85,PRO08,Operating profit margin
+NAUKRI,pro,Dividend yield of 4.29% indicates dividend income.,80,PRO12,Dividend yield
+NESTLEIND,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+NESTLEIND,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+NESTLEIND,pro,Strong return on equity of 117.75%.,90,PRO01,ROE
+NESTLEIND,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+NESTLEIND,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+NESTLEIND,pro,Strong interest coverage of 41.19 times.,88,PRO04,Interest coverage
+NESTLEIND,pro,Net profit CAGR of 12.12% indicates growth.,88,PRO10,Historical profit CAGR
+NESTLEIND,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+NESTLEIND,pro,Strong net profit margin of 16.12%.,85,PRO07,Net profit margin
+NESTLEIND,pro,Strong operating profit margin of 24.00%.,85,PRO08,Operating profit margin
+NESTLEIND,pro,Dividend yield of 3.85% indicates dividend income.,80,PRO12,Dividend yield
+NHPC,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+NHPC,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+NHPC,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+NHPC,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+NHPC,pro,Strong interest coverage of 11.24 times.,88,PRO04,Interest coverage
+NHPC,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+NHPC,pro,Strong net profit margin of 41.82%.,85,PRO07,Net profit margin
+NHPC,pro,Strong operating profit margin of 50.00%.,85,PRO08,Operating profit margin
+NTPC,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+NTPC,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+NTPC,pro,Strong interest coverage of 4.61 times.,88,PRO04,Interest coverage
+NTPC,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+NTPC,pro,Strong operating profit margin of 29.00%.,85,PRO08,Operating profit margin
+ONGC,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+ONGC,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+ONGC,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+ONGC,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+ONGC,pro,Strong interest coverage of 11.36 times.,88,PRO04,Interest coverage
+ONGC,pro,Sales CAGR of 12.49% indicates growth.,88,PRO09,Historical sales CAGR
+ONGC,pro,Healthy return on equity of 16.94%.,85,PRO02,ROE
+ONGC,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+ONGC,pro,Strong operating profit margin of 17.00%.,85,PRO08,Operating profit margin
+ONGC,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+PFC,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+PFC,con,Low interest coverage may indicate difficulty servicing interest.,90,CON03,Interest coverage
+PFC,con,Negative free cash flow reported.,88,CON04,Free cash flow
+PFC,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+PFC,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+PFC,pro,Strong return on equity of 26.16%.,90,PRO01,ROE
+PFC,pro,Sales CAGR of 16.34% indicates growth.,88,PRO09,Historical sales CAGR
+PFC,pro,Net profit CAGR of 17.62% indicates growth.,88,PRO10,Historical profit CAGR
+PFC,pro,Strong net profit margin of 28.92%.,85,PRO07,Net profit margin
+PFC,pro,Strong operating profit margin of 37.00%.,85,PRO08,Operating profit margin
+PIDILITIND,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+PIDILITIND,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+PIDILITIND,pro,Strong return on equity of 20.78%.,90,PRO01,ROE
+PIDILITIND,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+PIDILITIND,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+PIDILITIND,pro,Strong interest coverage of 54.33 times.,88,PRO04,Interest coverage
+PIDILITIND,pro,Sales CAGR of 11.67% indicates growth.,88,PRO09,Historical sales CAGR
+PIDILITIND,pro,Net profit CAGR of 13.74% indicates growth.,88,PRO10,Historical profit CAGR
+PIDILITIND,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+PIDILITIND,pro,Strong operating profit margin of 22.00%.,85,PRO08,Operating profit margin
+PNB,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+PNB,con,Negative free cash flow reported.,88,CON04,Free cash flow
+PNB,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+PNB,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+PNB,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+PNB,pro,Strong return on equity of 61.32%.,90,PRO01,ROE
+PNB,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+POWERGRID,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+POWERGRID,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+POWERGRID,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+POWERGRID,pro,Strong interest coverage of 4.60 times.,88,PRO04,Interest coverage
+POWERGRID,pro,Sales CAGR of 12.08% indicates growth.,88,PRO09,Historical sales CAGR
+POWERGRID,pro,Net profit CAGR of 12.38% indicates growth.,88,PRO10,Historical profit CAGR
+POWERGRID,pro,Healthy return on equity of 17.87%.,85,PRO02,ROE
+POWERGRID,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+POWERGRID,pro,Strong net profit margin of 33.97%.,85,PRO07,Net profit margin
+POWERGRID,pro,Strong operating profit margin of 87.00%.,85,PRO08,Operating profit margin
+POWERGRID,pro,Dividend yield of 3.09% indicates dividend income.,80,PRO12,Dividend yield
+RECLTD,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+RECLTD,con,Negative free cash flow reported.,88,CON04,Free cash flow
+RECLTD,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+RECLTD,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+RECLTD,pro,Strong return on equity of 20.40%.,90,PRO01,ROE
+RECLTD,pro,Sales CAGR of 12.02% indicates growth.,88,PRO09,Historical sales CAGR
+RECLTD,pro,Net profit CAGR of 12.60% indicates growth.,88,PRO10,Historical profit CAGR
+RECLTD,pro,Strong net profit margin of 29.77%.,85,PRO07,Net profit margin
+RECLTD,pro,Strong operating profit margin of 101.00%.,85,PRO08,Operating profit margin
+RELIANCE,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+RELIANCE,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+RELIANCE,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+RELIANCE,pro,Strong interest coverage of 7.73 times.,88,PRO04,Interest coverage
+RELIANCE,pro,Net profit CAGR of 12.86% indicates growth.,88,PRO10,Historical profit CAGR
+RELIANCE,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+RELIANCE,pro,Strong operating profit margin of 18.00%.,85,PRO08,Operating profit margin
+RELIANCE,pro,Dividend yield of 4.21% indicates dividend income.,80,PRO12,Dividend yield
+SBILIFE,con,Negative free cash flow reported.,88,CON04,Free cash flow
+SBILIFE,con,Low operating profit margin of 0.00%.,82,CON07,Operating profit margin
+SBILIFE,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+SBILIFE,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+SBILIFE,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+SBILIFE,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+SBILIFE,pro,Strong interest coverage of 240.33 times.,88,PRO04,Interest coverage
+SBILIFE,pro,Sales CAGR of 21.96% indicates growth.,88,PRO09,Historical sales CAGR
+SBILIFE,pro,Net profit CAGR of 10.52% indicates growth.,88,PRO10,Historical profit CAGR
+SBIN,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+SBIN,pro,Net profit CAGR of 12.76% indicates growth.,88,PRO10,Historical profit CAGR
+SHREECEM,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+SHREECEM,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+SHREECEM,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+SHREECEM,pro,Strong interest coverage of 19.83 times.,88,PRO04,Interest coverage
+SHREECEM,pro,Sales CAGR of 12.87% indicates growth.,88,PRO09,Historical sales CAGR
+SHREECEM,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+SHREECEM,pro,Strong operating profit margin of 22.00%.,85,PRO08,Operating profit margin
+SHREECEM,pro,Dividend yield of 3.20% indicates dividend income.,80,PRO12,Dividend yield
+SHRIRAMFIN,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+SHRIRAMFIN,con,Low interest coverage may indicate difficulty servicing interest.,90,CON03,Interest coverage
+SHRIRAMFIN,con,Negative free cash flow reported.,88,CON04,Free cash flow
+SHRIRAMFIN,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+SHRIRAMFIN,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+SHRIRAMFIN,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+SHRIRAMFIN,pro,Sales CAGR of 16.15% indicates growth.,88,PRO09,Historical sales CAGR
+SHRIRAMFIN,pro,Net profit CAGR of 15.88% indicates growth.,88,PRO10,Historical profit CAGR
+SHRIRAMFIN,pro,Healthy return on equity of 15.12%.,85,PRO02,ROE
+SHRIRAMFIN,pro,Strong net profit margin of 20.33%.,85,PRO07,Net profit margin
+SHRIRAMFIN,pro,Strong operating profit margin of 29.00%.,85,PRO08,Operating profit margin
+SIEMENS,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+SIEMENS,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+SIEMENS,pro,Strong interest coverage of 67.15 times.,88,PRO04,Interest coverage
+SIEMENS,pro,Healthy return on equity of 17.70%.,85,PRO02,ROE
+SIEMENS,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+SIEMENS,pro,Dividend yield of 3.69% indicates dividend income.,80,PRO12,Dividend yield
+SUNPHARMA,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+SUNPHARMA,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+SUNPHARMA,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+SUNPHARMA,pro,Strong interest coverage of 58.33 times.,88,PRO04,Interest coverage
+SUNPHARMA,pro,Sales CAGR of 14.32% indicates growth.,88,PRO09,Historical sales CAGR
+SUNPHARMA,pro,Healthy return on equity of 15.09%.,85,PRO02,ROE
+SUNPHARMA,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+SUNPHARMA,pro,Strong net profit margin of 19.82%.,85,PRO07,Net profit margin
+SUNPHARMA,pro,Strong operating profit margin of 28.00%.,85,PRO08,Operating profit margin
+SUNPHARMA,pro,Dividend yield of 3.88% indicates dividend income.,80,PRO12,Dividend yield
+TATACONSUM,con,Low return on equity of 7.57%.,85,CON01,ROE
+TATACONSUM,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+TATACONSUM,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+TATACONSUM,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+TATACONSUM,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+TATACONSUM,pro,Strong interest coverage of 25.32 times.,88,PRO04,Interest coverage
+TATACONSUM,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+TATACONSUM,pro,Strong operating profit margin of 15.00%.,85,PRO08,Operating profit margin
+TATAMOTORS,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+TATAMOTORS,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+TATAMOTORS,pro,Strong return on equity of 37.46%.,90,PRO01,ROE
+TATAMOTORS,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+TATAMOTORS,pro,Strong interest coverage of 6.53 times.,88,PRO04,Interest coverage
+TATAMOTORS,pro,Net profit CAGR of 11.12% indicates growth.,88,PRO10,Historical profit CAGR
+TATAMOTORS,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+TATAMOTORS,pro,Dividend yield of 3.65% indicates dividend income.,80,PRO12,Dividend yield
+TATAPOWER,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+TATAPOWER,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+TATAPOWER,pro,Strong interest coverage of 3.05 times.,88,PRO04,Interest coverage
+TATAPOWER,pro,Net profit CAGR of 38.08% indicates growth.,88,PRO10,Historical profit CAGR
+TATAPOWER,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+TATAPOWER,pro,Strong operating profit margin of 17.00%.,85,PRO08,Operating profit margin
+TATAPOWER,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+TATASTEEL,con,Negative net profit margin reported.,95,CON06,Net profit margin
+TATASTEEL,con,Low return on equity of -5.33%.,85,CON01,ROE
+TATASTEEL,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+TATASTEEL,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+TATASTEEL,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+TCS,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+TCS,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+TCS,pro,Strong return on equity of 50.94%.,90,PRO01,ROE
+TCS,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+TCS,pro,Strong interest coverage of 87.10 times.,88,PRO04,Interest coverage
+TCS,pro,Sales CAGR of 12.97% indicates growth.,88,PRO09,Historical sales CAGR
+TCS,pro,Net profit CAGR of 11.39% indicates growth.,88,PRO10,Historical profit CAGR
+TCS,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+TCS,pro,Strong net profit margin of 19.14%.,85,PRO07,Net profit margin
+TCS,pro,Strong operating profit margin of 27.00%.,85,PRO08,Operating profit margin
+TECHM,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+TECHM,con,High P/E ratio may indicate expensive valuation.,82,CON10,P/E ratio
+TECHM,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+TECHM,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+TECHM,pro,Strong interest coverage of 13.86 times.,88,PRO04,Interest coverage
+TECHM,pro,Sales CAGR of 20.20% indicates growth.,88,PRO09,Historical sales CAGR
+TECHM,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+TITAN,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+TITAN,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+TITAN,pro,Strong return on equity of 37.22%.,90,PRO01,ROE
+TITAN,pro,Strong interest coverage of 9.41 times.,88,PRO04,Interest coverage
+TITAN,pro,Sales CAGR of 15.85% indicates growth.,88,PRO09,Historical sales CAGR
+TITAN,pro,Net profit CAGR of 15.38% indicates growth.,88,PRO10,Historical profit CAGR
+TITAN,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+TITAN,pro,Dividend yield of 3.10% indicates dividend income.,80,PRO12,Dividend yield
+TITAN,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+TORNTPHARM,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+TORNTPHARM,pro,Strong return on equity of 24.15%.,90,PRO01,ROE
+TORNTPHARM,pro,Operating cash flow exceeds reported net profit.,90,PRO06,CFO/PAT
+TORNTPHARM,pro,Strong interest coverage of 9.93 times.,88,PRO04,Interest coverage
+TORNTPHARM,pro,Sales CAGR of 11.62% indicates growth.,88,PRO09,Historical sales CAGR
+TORNTPHARM,pro,Net profit CAGR of 12.92% indicates growth.,88,PRO10,Historical profit CAGR
+TORNTPHARM,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+TORNTPHARM,pro,Strong net profit margin of 15.44%.,85,PRO07,Net profit margin
+TORNTPHARM,pro,Strong operating profit margin of 31.00%.,85,PRO08,Operating profit margin
+TRENT,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+TRENT,con,High price-to-book ratio may indicate expensive valuation.,82,CON11,P/B ratio
+TRENT,pro,Strong return on equity of 36.31%.,90,PRO01,ROE
+TRENT,pro,Low debt-to-equity ratio indicates moderate leverage.,88,PRO03,Debt-to-equity
+TRENT,pro,Strong interest coverage of 8.04 times.,88,PRO04,Interest coverage
+TRENT,pro,Sales CAGR of 17.34% indicates growth.,88,PRO09,Historical sales CAGR
+TRENT,pro,Net profit CAGR of 31.11% indicates growth.,88,PRO10,Historical profit CAGR
+TRENT,pro,Company reports positive free cash flow.,85,PRO05,Free cash flow
+TRENT,pro,Strong operating profit margin of 16.00%.,85,PRO08,Operating profit margin
+TRENT,pro,Dividend yield of 3.46% indicates dividend income.,80,PRO12,Dividend yield
+TRENT,pro,P/E ratio is below 20 times.,75,PRO11,P/E ratio
+TVSMOTOR,con,High debt-to-equity ratio indicates elevated leverage.,90,CON02,Debt-to-equity
+TVSMOTOR,con,Negative free cash flow reported.,88,CON04,Free cash flow
+TVSMOTOR,con,Operating cash flow is weak relative to net profit.,88,CON05,CFO/PAT
+TVSMOTOR,con,Borrowings increased by more than 30% over the available period.,85,CON12,Historical borrowings
+TVSMOTOR,pro,Strong return on equity of 26.22%.,90,PRO01,ROE
+TVSMOTOR,pro,Sales CAGR of 16.19% indicates growth.,88,PRO09,Historical sales CAGR
+TVSMOTOR,pro,Net profit CAGR of 22.09% indicates growth.,88,PRO10,Historical profit CAGR
+TVSMOTOR,pro,Dividend yield of 3.07% indicates dividend income.,80,PRO12,Dividend yield

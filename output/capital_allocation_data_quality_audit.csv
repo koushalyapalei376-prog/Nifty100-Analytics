@@ -1,0 +1,182 @@
+table_name,company_id,year,duplicate_rows,status
+balancesheet,ABB,2024,2,Conflicting duplicates - excluded
+balancesheet,ADANIENSOL,2024,2,Conflicting duplicates - excluded
+balancesheet,ADANIENT,2024,2,Conflicting duplicates - excluded
+balancesheet,ADANIGREEN,2024,2,Conflicting duplicates - excluded
+balancesheet,ADANIPORTS,2024,2,Conflicting duplicates - excluded
+balancesheet,ADANIPOWER,2024,2,Conflicting duplicates - excluded
+balancesheet,AMBUJACEM,2024,2,Conflicting duplicates - excluded
+balancesheet,APOLLOHOSP,2024,2,Conflicting duplicates - excluded
+balancesheet,ASIANPAINT,2013,2,Identical duplicates - one retained
+balancesheet,ASIANPAINT,2014,2,Identical duplicates - one retained
+balancesheet,ASIANPAINT,2015,2,Identical duplicates - one retained
+balancesheet,ASIANPAINT,2016,2,Identical duplicates - one retained
+balancesheet,ASIANPAINT,2017,2,Identical duplicates - one retained
+balancesheet,ASIANPAINT,2018,2,Identical duplicates - one retained
+balancesheet,ASIANPAINT,2019,2,Identical duplicates - one retained
+balancesheet,ASIANPAINT,2020,2,Identical duplicates - one retained
+balancesheet,ASIANPAINT,2021,2,Identical duplicates - one retained
+balancesheet,ASIANPAINT,2022,2,Identical duplicates - one retained
+balancesheet,ASIANPAINT,2023,2,Identical duplicates - one retained
+balancesheet,ASIANPAINT,2024,4,Conflicting duplicates - excluded
+balancesheet,ATGL,2024,2,Conflicting duplicates - excluded
+balancesheet,BAJAJ-AUTO,2024,2,Conflicting duplicates - excluded
+balancesheet,BAJAJFINSV,2024,2,Conflicting duplicates - excluded
+balancesheet,BAJAJHLDNG,2024,2,Conflicting duplicates - excluded
+balancesheet,BAJFINANCE,2024,2,Conflicting duplicates - excluded
+balancesheet,BEL,2024,2,Conflicting duplicates - excluded
+balancesheet,BHARTIARTL,2024,2,Conflicting duplicates - excluded
+balancesheet,BHEL,2024,2,Conflicting duplicates - excluded
+balancesheet,BOSCHLTD,2024,2,Conflicting duplicates - excluded
+balancesheet,BPCL,2024,2,Conflicting duplicates - excluded
+balancesheet,BRITANNIA,2024,2,Conflicting duplicates - excluded
+balancesheet,CHOLAFIN,2024,2,Conflicting duplicates - excluded
+balancesheet,CIPLA,2024,2,Conflicting duplicates - excluded
+balancesheet,COALINDIA,2024,2,Conflicting duplicates - excluded
+balancesheet,DABUR,2024,2,Conflicting duplicates - excluded
+balancesheet,DIVISLAB,2024,2,Conflicting duplicates - excluded
+balancesheet,DLF,2024,2,Conflicting duplicates - excluded
+balancesheet,DMART,2024,2,Conflicting duplicates - excluded
+balancesheet,DRREDDY,2024,2,Conflicting duplicates - excluded
+balancesheet,EICHERMOT,2024,2,Conflicting duplicates - excluded
+balancesheet,GAIL,2024,2,Conflicting duplicates - excluded
+balancesheet,GODREJCP,2024,2,Conflicting duplicates - excluded
+balancesheet,GRASIM,2024,2,Conflicting duplicates - excluded
+balancesheet,HAL,2024,2,Conflicting duplicates - excluded
+balancesheet,HAVELLS,2024,2,Conflicting duplicates - excluded
+balancesheet,HCLTECH,2024,2,Conflicting duplicates - excluded
+balancesheet,HDFCLIFE,2024,2,Conflicting duplicates - excluded
+balancesheet,HEROMOTOCO,2024,2,Conflicting duplicates - excluded
+balancesheet,HINDALCO,2024,2,Conflicting duplicates - excluded
+balancesheet,HINDUNILVR,2024,2,Conflicting duplicates - excluded
+balancesheet,ICICIGI,2024,2,Conflicting duplicates - excluded
+balancesheet,ICICIPRULI,2024,2,Conflicting duplicates - excluded
+balancesheet,INDIGO,2024,2,Conflicting duplicates - excluded
+balancesheet,INFY,2024,2,Conflicting duplicates - excluded
+balancesheet,IOC,2024,2,Conflicting duplicates - excluded
+balancesheet,IRCTC,2024,2,Conflicting duplicates - excluded
+balancesheet,IRFC,2024,2,Conflicting duplicates - excluded
+balancesheet,ITC,2024,2,Conflicting duplicates - excluded
+balancesheet,JINDALSTEL,2024,2,Conflicting duplicates - excluded
+balancesheet,JIOFIN,2024,2,Conflicting duplicates - excluded
+balancesheet,JSWENERGY,2024,2,Conflicting duplicates - excluded
+balancesheet,JSWSTEEL,2024,2,Conflicting duplicates - excluded
+balancesheet,LICI,2024,2,Conflicting duplicates - excluded
+balancesheet,LODHA,2024,2,Conflicting duplicates - excluded
+balancesheet,LT,2024,2,Conflicting duplicates - excluded
+balancesheet,LTIM,2024,2,Conflicting duplicates - excluded
+balancesheet,M&M,2024,2,Conflicting duplicates - excluded
+balancesheet,MARUTI,2024,2,Conflicting duplicates - excluded
+balancesheet,MOTHERSON,2024,2,Conflicting duplicates - excluded
+balancesheet,NAUKRI,2024,2,Conflicting duplicates - excluded
+balancesheet,NESTLEIND,2024,2,Conflicting duplicates - excluded
+balancesheet,NHPC,2024,2,Conflicting duplicates - excluded
+balancesheet,NTPC,2024,2,Conflicting duplicates - excluded
+balancesheet,ONGC,2024,2,Conflicting duplicates - excluded
+balancesheet,PFC,2024,2,Conflicting duplicates - excluded
+balancesheet,PIDILITIND,2024,2,Conflicting duplicates - excluded
+balancesheet,PNB,2013,5,Identical duplicates - one retained
+balancesheet,PNB,2014,5,Identical duplicates - one retained
+balancesheet,PNB,2015,5,Identical duplicates - one retained
+balancesheet,PNB,2016,5,Identical duplicates - one retained
+balancesheet,PNB,2017,5,Identical duplicates - one retained
+balancesheet,PNB,2018,5,Identical duplicates - one retained
+balancesheet,PNB,2019,5,Identical duplicates - one retained
+balancesheet,PNB,2020,5,Identical duplicates - one retained
+balancesheet,PNB,2021,5,Identical duplicates - one retained
+balancesheet,PNB,2022,5,Identical duplicates - one retained
+balancesheet,PNB,2023,5,Identical duplicates - one retained
+balancesheet,PNB,2024,5,Identical duplicates - one retained
+balancesheet,POWERGRID,2013,2,Identical duplicates - one retained
+balancesheet,POWERGRID,2014,2,Identical duplicates - one retained
+balancesheet,POWERGRID,2015,2,Identical duplicates - one retained
+balancesheet,POWERGRID,2016,2,Identical duplicates - one retained
+balancesheet,POWERGRID,2017,2,Identical duplicates - one retained
+balancesheet,POWERGRID,2018,2,Identical duplicates - one retained
+balancesheet,POWERGRID,2019,2,Identical duplicates - one retained
+balancesheet,POWERGRID,2020,2,Identical duplicates - one retained
+balancesheet,POWERGRID,2021,2,Identical duplicates - one retained
+balancesheet,POWERGRID,2022,2,Identical duplicates - one retained
+balancesheet,POWERGRID,2023,2,Identical duplicates - one retained
+balancesheet,POWERGRID,2024,4,Conflicting duplicates - excluded
+balancesheet,RECLTD,2024,2,Conflicting duplicates - excluded
+balancesheet,RELIANCE,2024,2,Conflicting duplicates - excluded
+balancesheet,SBILIFE,2024,2,Conflicting duplicates - excluded
+balancesheet,SHREECEM,2024,2,Conflicting duplicates - excluded
+balancesheet,SHRIRAMFIN,2024,2,Conflicting duplicates - excluded
+balancesheet,SUNPHARMA,2024,2,Conflicting duplicates - excluded
+balancesheet,TATACONSUM,2024,2,Conflicting duplicates - excluded
+balancesheet,TATAMOTORS,2024,2,Conflicting duplicates - excluded
+balancesheet,TATAPOWER,2024,2,Conflicting duplicates - excluded
+balancesheet,TATASTEEL,2024,2,Conflicting duplicates - excluded
+balancesheet,TCS,2024,2,Conflicting duplicates - excluded
+balancesheet,TECHM,2013,2,Identical duplicates - one retained
+balancesheet,TECHM,2014,2,Identical duplicates - one retained
+balancesheet,TECHM,2015,2,Identical duplicates - one retained
+balancesheet,TECHM,2016,2,Identical duplicates - one retained
+balancesheet,TECHM,2017,2,Identical duplicates - one retained
+balancesheet,TECHM,2018,2,Identical duplicates - one retained
+balancesheet,TECHM,2019,2,Identical duplicates - one retained
+balancesheet,TECHM,2020,2,Identical duplicates - one retained
+balancesheet,TECHM,2021,2,Identical duplicates - one retained
+balancesheet,TECHM,2022,2,Identical duplicates - one retained
+balancesheet,TECHM,2023,2,Identical duplicates - one retained
+balancesheet,TECHM,2024,4,Conflicting duplicates - excluded
+balancesheet,TITAN,2024,2,Conflicting duplicates - excluded
+balancesheet,TORNTPHARM,2024,2,Conflicting duplicates - excluded
+balancesheet,TRENT,2024,2,Conflicting duplicates - excluded
+balancesheet,TVSMOTOR,2024,2,Conflicting duplicates - excluded
+balancesheet,ULTRACEMCO,2024,2,Conflicting duplicates - excluded
+balancesheet,UNITDSPR,2024,2,Conflicting duplicates - excluded
+balancesheet,VEDL,2024,2,Conflicting duplicates - excluded
+balancesheet,WIPRO,2024,2,Conflicting duplicates - excluded
+balancesheet,ZOMATO,2024,2,Conflicting duplicates - excluded
+balancesheet,ZYDUSLIFE,2024,2,Conflicting duplicates - excluded
+cashflow,ABB,2014,2,Conflicting duplicates - excluded
+cashflow,ABB,2015,2,Conflicting duplicates - excluded
+cashflow,ABB,2016,2,Conflicting duplicates - excluded
+cashflow,ABB,2017,2,Conflicting duplicates - excluded
+cashflow,ABB,2018,2,Conflicting duplicates - excluded
+cashflow,ABB,2019,2,Conflicting duplicates - excluded
+cashflow,ABB,2020,2,Conflicting duplicates - excluded
+cashflow,ABB,2021,2,Conflicting duplicates - excluded
+cashflow,ABB,2022,2,Conflicting duplicates - excluded
+cashflow,ABB,2023,2,Conflicting duplicates - excluded
+cashflow,ABB,2024,2,Conflicting duplicates - excluded
+cashflow,BAJAJ-AUTO,2013,2,Identical duplicates - one retained
+cashflow,BAJAJ-AUTO,2014,2,Identical duplicates - one retained
+cashflow,BAJAJ-AUTO,2015,2,Identical duplicates - one retained
+cashflow,BAJAJ-AUTO,2016,2,Identical duplicates - one retained
+cashflow,BAJAJ-AUTO,2017,2,Identical duplicates - one retained
+cashflow,BAJAJ-AUTO,2018,2,Identical duplicates - one retained
+cashflow,BAJAJ-AUTO,2019,2,Identical duplicates - one retained
+cashflow,BAJAJ-AUTO,2020,2,Identical duplicates - one retained
+cashflow,BAJAJ-AUTO,2021,2,Identical duplicates - one retained
+cashflow,BAJAJ-AUTO,2022,2,Identical duplicates - one retained
+cashflow,BAJAJ-AUTO,2023,2,Identical duplicates - one retained
+cashflow,BAJAJ-AUTO,2024,2,Identical duplicates - one retained
+cashflow,TCS,2013,2,Identical duplicates - one retained
+cashflow,TCS,2014,2,Identical duplicates - one retained
+cashflow,TCS,2015,2,Identical duplicates - one retained
+cashflow,TCS,2016,2,Identical duplicates - one retained
+cashflow,TCS,2017,2,Identical duplicates - one retained
+cashflow,TCS,2018,2,Identical duplicates - one retained
+cashflow,TCS,2019,2,Identical duplicates - one retained
+cashflow,TCS,2020,2,Identical duplicates - one retained
+cashflow,TCS,2021,2,Identical duplicates - one retained
+cashflow,TCS,2022,2,Identical duplicates - one retained
+cashflow,TCS,2023,2,Identical duplicates - one retained
+cashflow,TCS,2024,2,Identical duplicates - one retained
+profitandloss,ADANIPORTS,2013,2,Identical duplicates - one retained
+profitandloss,ADANIPORTS,2014,2,Identical duplicates - one retained
+profitandloss,ADANIPORTS,2015,2,Identical duplicates - one retained
+profitandloss,ADANIPORTS,2016,2,Identical duplicates - one retained
+profitandloss,ADANIPORTS,2017,2,Identical duplicates - one retained
+profitandloss,ADANIPORTS,2018,2,Identical duplicates - one retained
+profitandloss,ADANIPORTS,2019,2,Identical duplicates - one retained
+profitandloss,ADANIPORTS,2020,2,Identical duplicates - one retained
+profitandloss,ADANIPORTS,2021,2,Identical duplicates - one retained
+profitandloss,ADANIPORTS,2022,2,Identical duplicates - one retained
+profitandloss,ADANIPORTS,2023,2,Identical duplicates - one retained
+profitandloss,ADANIPORTS,2024,2,Identical duplicates - one retained
+profitandloss,ADANIPORTS,TTM,2,Identical duplicates - one retained

@@ -1,0 +1,16 @@
+company_id,metric_type,raw_text,reason
+SBILIFE,compounded_sales_growth,TTM:            43%,Does not match required Years percentage pattern
+SBILIFE,compounded_profit_growth,TTM:                 18%,Does not match required Years percentage pattern
+SBILIFE,roe,Last Year:      12%,Does not match required Years percentage pattern
+TCS,compounded_sales_growth,TTM:            5%,Does not match required Years percentage pattern
+TCS,compounded_profit_growth,TTM:                 8%,Does not match required Years percentage pattern
+TCS,roe,Last Year:       52%,Does not match required Years percentage pattern
+WIPRO,compounded_sales_growth,TTM:           -3%,Does not match required Years percentage pattern
+WIPRO,compounded_profit_growth,TTM:                 1%,Does not match required Years percentage pattern
+WIPRO,roe,Last Year:       14%,Does not match required Years percentage pattern
+HDFCBANK,compounded_sales_growth,TTM:            47%,Does not match required Years percentage pattern
+HDFCBANK,compounded_profit_growth,TTM:                27%,Does not match required Years percentage pattern
+HDFCBANK,roe,Last Year:    17%,Does not match required Years percentage pattern
+INFY,compounded_sales_growth,TTM:            3%,Does not match required Years percentage pattern
+INFY,compounded_profit_growth,TTM:                 8%,Does not match required Years percentage pattern
+INFY,roe,Last Year:     32%,Does not match required Years percentage pattern

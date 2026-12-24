@@ -1,0 +1,182 @@
+table_name,company_id,year,records_found,action,reason
+cashflow,TCS,2013,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,TCS,2014,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,TCS,2015,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,TCS,2016,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,TCS,2017,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,TCS,2018,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,TCS,2019,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,TCS,2020,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,TCS,2021,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,TCS,2022,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,TCS,2023,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,TCS,2024,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,ABB,2014,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+cashflow,ABB,2015,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+cashflow,ABB,2016,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+cashflow,ABB,2017,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+cashflow,ABB,2018,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+cashflow,ABB,2019,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+cashflow,ABB,2020,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+cashflow,ABB,2021,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+cashflow,ABB,2022,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+cashflow,ABB,2023,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+cashflow,ABB,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+cashflow,BAJAJ-AUTO,2013,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,BAJAJ-AUTO,2014,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,BAJAJ-AUTO,2015,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,BAJAJ-AUTO,2016,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,BAJAJ-AUTO,2017,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,BAJAJ-AUTO,2018,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,BAJAJ-AUTO,2019,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,BAJAJ-AUTO,2020,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,BAJAJ-AUTO,2021,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,BAJAJ-AUTO,2022,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,BAJAJ-AUTO,2023,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+cashflow,BAJAJ-AUTO,2024,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+profitandloss,ADANIPORTS,2013,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+profitandloss,ADANIPORTS,2014,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+profitandloss,ADANIPORTS,2015,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+profitandloss,ADANIPORTS,2016,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+profitandloss,ADANIPORTS,2017,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+profitandloss,ADANIPORTS,2018,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+profitandloss,ADANIPORTS,2019,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+profitandloss,ADANIPORTS,2020,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+profitandloss,ADANIPORTS,2021,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+profitandloss,ADANIPORTS,2022,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+profitandloss,ADANIPORTS,2023,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+profitandloss,ADANIPORTS,2024,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+profitandloss,ADANIPORTS,TTM,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,ABB,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ADANIENSOL,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ADANIENT,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ADANIGREEN,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ADANIPORTS,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ADANIPOWER,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,AMBUJACEM,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,APOLLOHOSP,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ASIANPAINT,2013,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,ASIANPAINT,2014,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,ASIANPAINT,2015,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,ASIANPAINT,2016,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,ASIANPAINT,2017,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,ASIANPAINT,2018,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,ASIANPAINT,2019,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,ASIANPAINT,2020,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,ASIANPAINT,2021,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,ASIANPAINT,2022,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,ASIANPAINT,2023,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,ASIANPAINT,2024,4,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ATGL,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,BAJAJ-AUTO,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,BAJAJFINSV,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,BAJAJHLDNG,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,BAJFINANCE,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,BEL,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,BHARTIARTL,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,BHEL,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,BOSCHLTD,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,BPCL,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,BRITANNIA,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,CHOLAFIN,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,CIPLA,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,COALINDIA,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,DABUR,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,DIVISLAB,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,DLF,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,DMART,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,DRREDDY,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,EICHERMOT,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,GAIL,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,GODREJCP,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,GRASIM,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,HAL,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,HCLTECH,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,HAVELLS,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,HDFCLIFE,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,HEROMOTOCO,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,HINDALCO,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,HINDUNILVR,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ICICIGI,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ICICIPRULI,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,INDIGO,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,INFY,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,IOC,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,IRCTC,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,IRFC,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ITC,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ONGC,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,NTPC,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,NHPC,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,NESTLEIND,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,NAUKRI,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,MOTHERSON,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,MARUTI,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,M&M,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,LTIM,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,LT,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,LODHA,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,LICI,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,JSWSTEEL,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,JSWENERGY,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,JIOFIN,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,JINDALSTEL,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,PFC,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,PIDILITIND,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,PNB,2013,5,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,PNB,2014,5,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,PNB,2015,5,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,PNB,2016,5,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,PNB,2017,5,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,PNB,2018,5,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,PNB,2019,5,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,PNB,2020,5,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,PNB,2021,5,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,PNB,2022,5,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,PNB,2023,5,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,PNB,2024,5,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,POWERGRID,2013,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,POWERGRID,2014,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,POWERGRID,2015,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,POWERGRID,2016,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,POWERGRID,2017,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,POWERGRID,2018,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,POWERGRID,2019,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,POWERGRID,2020,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,POWERGRID,2021,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,POWERGRID,2022,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,POWERGRID,2023,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,POWERGRID,2024,4,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,RECLTD,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,RELIANCE,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,SBILIFE,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ZYDUSLIFE,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,SHREECEM,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ZOMATO,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,WIPRO,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,VEDL,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,SHRIRAMFIN,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,UNITDSPR,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,SUNPHARMA,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,ULTRACEMCO,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,TVSMOTOR,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,TRENT,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,TORNTPHARM,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,TITAN,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,TECHM,2013,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,TECHM,2014,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,TECHM,2015,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,TECHM,2016,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,TECHM,2017,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,TECHM,2018,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,TECHM,2019,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,TECHM,2020,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,TECHM,2021,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,TECHM,2022,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,TECHM,2023,2,IDENTICAL_DUPLICATES_DEDUPLICATED,Relevant financial values are identical.
+balancesheet,TECHM,2024,4,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,TATACONSUM,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,TCS,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,TATASTEEL,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,TATAPOWER,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.
+balancesheet,TATAMOTORS,2024,2,CONFLICTING_GROUP_EXCLUDED,Relevant financial values differ; reporting basis is unverified.

@@ -1,0 +1,21 @@
+venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Database backups
+db/*backup*.db
+db/*backup*.sqlite
+
+# Temporary backup files
+*.backup
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup reports
+*.backup.md
